@@ -1,6 +1,8 @@
 # MODELO HXH
 ## Sistema inteligente de predicción de cancelaciones hoteleras
 
+## Github = https://github.com/mex052609/Modelo-HXH
+
 ### 1. Descripción del proyecto
 
 Modelo HXH es un sistema inteligente de gestión hotelera diseñado para anticipar posibles cancelaciones de reservas mediante técnicas de Machine Learning.
@@ -175,7 +177,3 @@ http://localhost:8501
 ```bash
 uv run pytest -v
 ```
-
-### 10. Evaluación y pruebas
-
-El modelo se ha evaluado mediante una división de los datos en entrenamiento y
